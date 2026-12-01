@@ -25,7 +25,6 @@ An interactive Power BI dashboard exploring restaurant data through geographical
 
 ## Dashboard File
 
-[Download Power BI Report](# Zomato Restaurant Data Analysis | Power BI
 
 An interactive Power BI dashboard exploring restaurant data through geographical distribution, pricing, and restaurant-level analysis.
 
